@@ -8,6 +8,9 @@ import { Loan } from '../../Loan';
   styleUrl: './api.component.css'
 })
 export class ApiComponent {
+onSubmit() {
+throw new Error('Method not implemented.');
+}
 
 loan :Loan= new Loan();
 loans :Loan [] =[];
@@ -16,12 +19,6 @@ lid ? :number;
   constructor(private apiService :ApiService){
     
   }
-
-
- 
-
-  
-
    
 fetchLoanById(): void {
     if (!this.lid) return;

@@ -16,3 +16,33 @@
 
 
 </div>
+
+
+
+<div class="container">
+  <form (ngSubmit)="onSubmit()">
+    <div class="form-group">
+      <label for=""> DETAILS</label>
+      <div class="form-group">
+      <label for="">Enter your LoanID</label>
+      <input
+        type="text"
+        class="form-control"
+        [(ngModel)]="loan.loanId"
+        name="ID"
+      />
+    </div>
+
+<div class="form-group">
+      <label for="">Enter your Name</label>
+      <input
+        type="text"
+        class="form-control"
+        [(ngModel)]="loan.borrowerName"
+        name="BRROWER"
+      />
+
+
+
+
+    </div>
